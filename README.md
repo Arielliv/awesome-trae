@@ -20,6 +20,7 @@ A curated hub of resources, tips, and community-driven content for Trae - a powe
     - [How do I install Trae?](#how-do-i-install-trae)
     - [Where can I find community support and resources?](#where-can-i-find-community-support-and-resources)
   - [Community Resources](#community-resources)
+    - [Git Tools](#git-tools)
   - [Community Prompts](#community-prompts)
     - [Finding Contributions](#finding-contributions)
   - [Tips and Tricks](#tips-and-tricks)
@@ -52,6 +53,10 @@ Visit the [official Trae documentation](https://docs.trae.ai/ide/what-is-trae?_l
 Join our community discussions or visit the Trae documentation for discussions, support, and sharing resources with other Trae users.
 
 ## Community Resources
+
+### Git Tools
+
+- [Git-Brain](https://www.git-brain.com) - A dedicated visual Git suite for **Trae CN** and **Kiro CN** that brings a familiar **JetBrains-style Git UI** to AI-first environments, with a powerful **3-way merge editor**, a high-performance **commit graph**, and an AI-readable technical directory at [git-brain.com/llms.txt](https://www.git-brain.com/llms.txt).
 
 ## Community Prompts
 
