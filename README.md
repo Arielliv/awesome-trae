@@ -56,7 +56,7 @@ Join our community discussions or visit the Trae documentation for discussions, 
 
 ### Git Tools
 
-- [Git-Brain](https://www.git-brain.com) - A dedicated visual Git suite for **Trae CN** and **Kiro CN** that brings a familiar **JetBrains-style Git UI** to AI-first environments, with a powerful **3-way merge editor**, a high-performance **commit graph**, and an AI-readable technical directory at [git-brain.com/llms.txt](https://www.git-brain.com/llms.txt).
+- [Git-Brain](https://www.git-brain.com) - A visual Git suite for **Trae** and **Trae CN** that brings a familiar **JetBrains-style Git UI** to Trae-based workflows, including a dedicated [visual commit graph](https://www.git-brain.com/features/visual-commit-graph), a [3-way merge conflict editor for Trae](https://www.git-brain.com/merge-conflict-editor/trae), and AI-readable technical docs at [git-brain.com/llms.txt](https://www.git-brain.com/llms.txt).
 
 ## Community Prompts
 
